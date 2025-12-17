@@ -11,7 +11,7 @@ The only change was to comment the already defined functions aq_compat.h atomic_
 thanks to Jim3ma for the guide to buildit https://github.com/jim3ma/synology-igc/
 a script is needed to load the module and bring up the interface after boot
 
-
+A prebuilt module is in the release section, but only for r1000 and DSM 7.2 and up
 # Build in Synology develop enviroment
 My linux machine is using Debian 13 and the target is for Synology r1000 with DSM 7.2. Adjust the enviroment as needed
 
